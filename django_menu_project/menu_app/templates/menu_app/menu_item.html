@@ -1,0 +1,14 @@
+<!-- menu_app/templates/menu_app/menu_item.html -->
+<li class="menu-item level-{{ level }} {% if item.is_active %}active{% endif %}">
+    <a href="{{ item.url }}" class="{% if item.is_active %}active{% endif %}">
+        {{ item.name }}
+    </a>
+
+    {% if item.children and item.is_expanded %}
+    <ul class="submenu level-{{ level|add:1 }}">
+        {% for child in item.children %}
+            {% include "menu_app/menu_item.html" with item=child level=level|add:1 %}
+        {% endfor %}
+    </ul>
+    {% endif %}
+</li>

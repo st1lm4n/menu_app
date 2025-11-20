@@ -1,0 +1,58 @@
+/* menu_app/static/menu_app/css/style.css */
+.menu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.menu-item {
+    margin: 5px 0;
+}
+
+.menu-item > a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 15px;
+    display: block;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.menu-item > a:hover {
+    background-color: #f8f9fa;
+}
+
+.menu-item > a.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.submenu {
+    list-style: none;
+    padding-left: 20px;
+    margin: 5px 0;
+}
+
+.submenu .menu-item > a {
+    padding: 6px 15px;
+    font-size: 0.9em;
+}
+
+/* Уровни вложенности */
+.level-0 > a {
+    font-weight: bold;
+    border-left: 3px solid transparent;
+}
+
+.level-0 > a.active {
+    border-left-color: #007bff;
+}
+
+.level-1 > a {
+    border-left: 2px solid #dee2e6;
+}
+
+.level-2 > a {
+    border-left: 1px solid #dee2e6;
+    font-size: 0.85em;
+}
